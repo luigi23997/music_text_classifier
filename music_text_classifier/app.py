@@ -28,7 +28,7 @@ A text classifier to determine if a sentence is about music or not.
 
 Fine-tuned from [DistilBERT](https://huggingface.co/distilbert/distilbert-base-uncased) on a [small dataset of music not-music text]
 
-See [source code]()
+See [source code](https://github.com/luigi23997/music_text_classifier)
 """
 
 demo = gr.Interface(
