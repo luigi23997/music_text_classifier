@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+env/
+gradio-env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.so
+
+# Build and distribution directories
+build/
+dist/
+*.egg-info/
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Logs and local config
+*.log
+.env
+
+model/
